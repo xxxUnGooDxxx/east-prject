@@ -140,7 +140,15 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--dark);color:var(-
   display:flex;align-items:center;justify-content:space-between;gap:24px;
 }
 .nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.nav-logo img{height:46px;width:auto}
+.nav-logo img{
+  height:54px;width:auto;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.85)) drop-shadow(0 0 10px rgba(255,255,255,.4)) drop-shadow(0 0 18px rgba(245,166,35,.5)) drop-shadow(0 0 6px rgba(74,158,223,.35));
+  transition:filter .3s;
+}
+.nav-logo:hover img{
+  filter:drop-shadow(0 0 6px rgba(255,255,255,1)) drop-shadow(0 0 16px rgba(255,255,255,.6)) drop-shadow(0 0 28px rgba(245,166,35,.7)) drop-shadow(0 0 10px rgba(74,158,223,.5));
+  animation:none;
+}
 .nav-logo-txt{
   font-family:'Rajdhani',sans-serif;font-weight:700;font-size:1.05rem;
   letter-spacing:.08em;color:var(--white);line-height:1.2;
@@ -233,10 +241,10 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--dark);color:var(-
 }
 .hs-lbl{font-size:.78rem;color:var(--gray);letter-spacing:.04em}
 .hero-vis{display:flex;align-items:center;justify-content:center;position:relative}
-.hero-logo-wrap{width:300px;height:300px;position:relative;transition:transform .12s ease-out}
+.hero-logo-wrap{width:600px;height:600px;position:relative;transition:transform .12s ease-out}
 .hero-logo-wrap img{
   width:100%;height:100%;object-fit:contain;
-  filter:drop-shadow(0 0 36px rgba(245,166,35,.28));
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.85)) drop-shadow(0 0 10px rgba(255,255,255,.4)) drop-shadow(0 0 28px rgba(245,166,35,.5)) drop-shadow(0 0 6px rgba(74,158,223,.35));
   animation:float 4s ease-in-out infinite;
 }
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
@@ -244,9 +252,9 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--dark);color:var(-
   position:absolute;border-radius:50%;border:1px solid;
   top:50%;left:50%;
 }
-.h-ring:nth-child(1){width:350px;height:350px;border-color:rgba(58,123,213,.18);transform:translate(-50%,-50%);animation:hring 8s linear infinite}
-.h-ring:nth-child(2){width:400px;height:400px;border-color:rgba(245,166,35,.09);transform:translate(-50%,-50%);animation:hring 12s linear infinite reverse}
-.h-ring:nth-child(3){width:450px;height:450px;border-color:rgba(58,123,213,.06);transform:translate(-50%,-50%);animation:hring 16s linear infinite}
+.h-ring:nth-child(1){width:700px;height:700px;border-color:rgba(58,123,213,.18);transform:translate(-50%,-50%);animation:hring 8s linear infinite}
+.h-ring:nth-child(2){width:800px;height:800px;border-color:rgba(245,166,35,.09);transform:translate(-50%,-50%);animation:hring 12s linear infinite reverse}
+.h-ring:nth-child(3){width:900px;height:900px;border-color:rgba(58,123,213,.06);transform:translate(-50%,-50%);animation:hring 16s linear infinite}
 @keyframes hring{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
 .scroll-hint{
   position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
@@ -339,7 +347,7 @@ section{padding:96px 0}
 .about-img-area{position:relative}
 .about-logo{
   width:100%;max-width:380px;
-  filter:drop-shadow(0 0 44px rgba(58,123,213,.28));
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.85)) drop-shadow(0 0 10px rgba(255,255,255,.4)) drop-shadow(0 0 28px rgba(245,166,35,.5)) drop-shadow(0 0 6px rgba(74,158,223,.35));
 }
 .about-badge{
   position:absolute;bottom:-16px;right:0;
@@ -424,7 +432,11 @@ section{padding:96px 0}
 /* ── FOOTER ── */
 footer{background:#03060d;padding:56px 0 28px;border-top:1px solid rgba(255,255,255,.05)}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px}
-.f-brand img{height:58px;margin-bottom:14px;display:block}
+.f-brand img{
+  display:block;width:116px;height:116px;object-fit:contain;
+  margin-bottom:14px;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.85)) drop-shadow(0 0 10px rgba(255,255,255,.4)) drop-shadow(0 0 18px rgba(245,166,35,.5)) drop-shadow(0 0 6px rgba(74,158,223,.35));
+}
 .f-brand p{font-size:.85rem;color:rgba(255,255,255,.45);line-height:1.72;max-width:270px}
 .f-hd{
   font-family:'Rajdhani',sans-serif;font-size:.95rem;font-weight:700;
@@ -555,7 +567,7 @@ footer{background:#03060d;padding:56px 0 28px;border-top:1px solid rgba(255,255,
         <div class="h-ring"></div>
         <div class="h-ring"></div>
         <div class="h-ring"></div>
-        <img src="logo_podpis.png" alt="Восток Информ Проект">
+        <img src="main.png" alt="Восток Информ Проект">
       </div>
     </div>
   </div>
@@ -628,7 +640,7 @@ footer{background:#03060d;padding:56px 0 28px;border-top:1px solid rgba(255,255,
   <div class="container">
     <div class="about-grid">
       <div class="about-img-area aos-l">
-        <img src="logo_podpis.png" alt="Восток Информ Проект" class="about-logo">
+        <img src="main.png" alt="Восток Информ Проект" class="about-logo">
         <div class="about-badge"><div class="big">15+</div><div class="sm">лет опыта</div></div>
       </div>
       <div class="about-txt">
@@ -776,7 +788,7 @@ footer{background:#03060d;padding:56px 0 28px;border-top:1px solid rgba(255,255,
   <div class="container">
     <div class="footer-grid">
       <div class="f-brand">
-        <img src="logo_podpis.png" alt="Восток Информ Проект">
+        <img src="main.png" alt="Восток Информ Проект">
         <p>Комплексное строительство объектов электроэнергетики, связи и систем безопасности по всей России.</p>
       </div>
       <div>
